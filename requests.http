@@ -1,0 +1,11 @@
+### Создать привычку
+POST http://localhost:8080/habits
+Content-Type: application/json
+
+{
+  "name": "Read book",
+  "description": "10 pages"
+}
+
+### Получить все привычки
+GET http://localhost:8080/habits
